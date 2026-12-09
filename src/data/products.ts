@@ -14,6 +14,7 @@ export interface Product {
   description: string;
   accentColor: string;
   image?: string;
+  shopUrl?: string;
   ingredients?: string;
   overlayTextDark?: boolean;
   ribbon?: string;
@@ -30,6 +31,7 @@ export const BALMS: Product[] = [
       'A lightweight, fast-absorbing facial balm made with hyaluronic acid, designed for everyday use to support smooth, hydrated, healthy-looking skin. Perfect for all skin types.',
     accentColor: '#382d72',
     image: imgSavingFace,
+    shopUrl: 'https://shop.highqtallow.com/product/saving-face/',
     ingredients: '75% grass-fed, grass-finished Alberta bison tallow, jojoba oil*, essential oils* (grapefruit, lavender, ginger, rosemary, jasmine), .1% hyaluronic acid mixture, *organic',
     ribbon: 'Best Seller',
     highlightPhrase: 'hyaluronic acid',
