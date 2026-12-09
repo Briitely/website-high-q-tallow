@@ -32,12 +32,22 @@ export default function ProductTeaser() {
             className="scroll-reveal grid grid-cols-1 md:grid-cols-3 gap-6"
           >
             {BALMS.map((product) => (
-              <ProductCard
-                key={product.name}
-                product={product}
-                isOpen={activeCard === product.name}
-                onToggle={() => handleToggle(product.name)}
-              />
+              <div key={product.name} className="grid content-start gap-3">
+                <ProductCard
+                  product={product}
+                  isOpen={activeCard === product.name}
+                  onToggle={() => handleToggle(product.name)}
+                />
+                {product.shopUrl && (
+                  <a
+                    href={product.shopUrl}
+                    aria-label={`Buy Now: ${product.name}`}
+                    className="inline-flex justify-self-start items-center justify-center bg-lavender hover:bg-lavender-dark text-midnight font-body text-sm font-semibold px-6 py-3 rounded-[10px] transition-colors"
+                  >
+                    Buy Now
+                  </a>
+                )}
+              </div>
             ))}
           </div>
         </div>
