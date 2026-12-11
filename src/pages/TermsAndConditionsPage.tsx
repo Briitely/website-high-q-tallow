@@ -17,7 +17,7 @@ export default function TermsAndConditionsPage() {
             Terms & Conditions
           </h1>
           <p className="font-body text-sm text-white/50 mt-4">
-            Effective Date: February 17, 2026
+            Effective Date: December 11, 2026
           </p>
         </div>
       </div>
@@ -176,7 +176,7 @@ export default function TermsAndConditionsPage() {
                   3. Payment
                 </h3>
                 <p>
-                  Payments are processed securely via Stripe through Briitely/GHL.
+                  Payments are processed securely by Stripe, our payment processor.
                 </p>
               </section>
 
