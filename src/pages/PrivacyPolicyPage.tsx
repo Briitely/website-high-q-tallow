@@ -17,7 +17,7 @@ export default function PrivacyPolicyPage() {
             Privacy Policy
           </h1>
           <p className="font-body text-sm text-white/50 mt-4">
-            Effective Date: February 17, 2026
+            Effective Date: December 11, 2026
           </p>
         </div>
       </div>
@@ -35,8 +35,8 @@ export default function PrivacyPolicyPage() {
             <p className="font-semibold text-midnight mb-1">Business Information:</p>
             <p>High Q Foods Inc.</p>
             <p>Operating as High Q Tallow</p>
-            <p>514 Stafford Dr N #200</p>
-            <p>Lethbridge, AB T1H 2B2</p>
+            <p>317 4 St S</p>
+            <p>Lethbridge, AB T1J 1Z9</p>
             <p>
               Email:{' '}
               <a
@@ -82,8 +82,8 @@ export default function PrivacyPolicyPage() {
               B. Payment Information
             </h3>
             <p className="mb-6">
-              All payment information is processed securely through Stripe via the Briitely/GHL
-              platform. We do not store full credit card numbers.
+              All payments are processed securely by Stripe, our payment processor. We do not
+              store full credit card numbers.
             </p>
 
             <h3 className="font-body text-lg font-semibold text-midnight mb-3">
@@ -164,7 +164,7 @@ export default function PrivacyPolicyPage() {
               Retail partner information submitted through our website is:
             </p>
             <ul className="list-disc pl-6 space-y-1">
-              <li>Stored securely within Briitely/GHL</li>
+              <li>Stored securely in our customer management system</li>
               <li>Reviewed manually</li>
               <li>Not sold or shared with third parties</li>
             </ul>
