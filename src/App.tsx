@@ -14,6 +14,7 @@ import WhereToBuyPage from './pages/WhereToBuyPage';
 import ContactPage from './pages/ContactPage';
 import PrivacyPolicyPage from './pages/PrivacyPolicyPage';
 import TermsAndConditionsPage from './pages/TermsAndConditionsPage';
+import NotFoundPage from './pages/NotFoundPage';
 import CookieConsent from './components/CookieConsent';
 import FloatingSocial from './components/FloatingSocial';
 import { SHOP_URL } from './config/shop';
@@ -51,6 +52,7 @@ function App() {
         <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
         <Route path="/terms-and-conditions" element={<TermsAndConditionsPage />} />
         <Route path="/shop" element={<ExternalRedirect url={SHOP_URL} />} />
+        <Route path="*" element={<NotFoundPage />} />
       </Routes>
       <FloatingSocial />
       <CookieConsent />
