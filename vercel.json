@@ -2,12 +2,30 @@
   "redirects": [
     {
       "source": "/(.*)",
-      "has": [{ "type": "host", "value": "www.highqtallow.com" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "www.highqtallow.com"
+        }
+      ],
       "destination": "https://highqtallow.com/$1",
+      "permanent": true
+    },
+    {
+      "source": "/home",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/where-to-purchase",
+      "destination": "/where-to-buy",
       "permanent": true
     }
   ],
   "rewrites": [
-    { "source": "/(.*)", "destination": "/index.html" }
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
   ]
 }
